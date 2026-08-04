@@ -56,5 +56,5 @@ class Consulta(models.Model):
         )
     )
 
-def __str__(self):
-    return f'Consulta {self.status} com sucesso.'
+    def __str__(self):
+        return f'Consulta {self.status} com sucesso.'
