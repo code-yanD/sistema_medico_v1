@@ -1,36 +1,112 @@
-## COMANDOS DO DJANGO
-1. Criando  ambiente vrtual -> python -m venv venv
-2. Ativando o ambiente virtual => .\venv\Scripts\activate
-3. Instalando o django -> pip install django
-4. Criando o projeto django -> django-admin startproject nome_do_projeto .
-5. Subindo o servidor -> python manage.py runserver
-6. Criando um novo app -> python manage.py startapp nome_do_app
-7. Criando um superusuario -> python manage.py createsuperuser
-8. Alterando a senha, caso você esqueça -> python manage.py changepassword nome_do_usuario
-9. gerando o pacote de migração -> python manage.py makemigrations
-10. Rodando as alterações do pacote de migração -> python manage.py migrate
-11. Comando para manipular imagens no django -> python -m pip install Pillow
+# Sistema Médico
 
-## OBSERVAÇÕES
-Em python, podemos ter mais de uma classe por arquivo.
+Sistema desenvolvido em **Python** utilizando o **Django** para gerenciamento de médicos, pacientes e consultas.
 
-## Tipos de dados do framework ORM
-`CharField()` -> é um campo de texto.
-    - max_length -> é o tamanho máximo do campo.
-    - choices -> é a possibilidade definida para aquele campo.
-`EmailField()` -> é um campo de email, ele valida se o email é valido (@,.).
-`DateTimeField()` -> é um campo de data e hora.
-    - default -> é o valor padrão.
-    - timezone.now -> é a data e hora atual(local).
-`BooleanField()` -> é um campo booleano.
-    - default=True -> é por padrão verdadeiro. 
-`TextField()` -> é um campo de texto.
-    - blank=True-> permite que o campo seja vazio.
-`ImageField()` -> é um campo de imagem.
-    - upload_to -> é o caminho onde a imagem será salva.
-    - %Y é o ano
-    - %m é o mês
-    - %d é o dia
-`ForeignKey()` -> é um campo de chave estrangeira.
-    - on_delete=models.CASCADE -> significa que qunado um paciente/medico for deletado, a consulta tambem será deletada
-    - verbose_name -> é o nome do campo que será exibido no admin.
+Este projeto foi desenvolvido durante a disciplina de **Estrutura de Dados**, no curso de **Análise e Desenvolvimento de Sistemas**, com o objetivo de praticar conceitos fundamentais do framework Django, modelagem de dados, relacionamentos entre entidades e operações CRUD utilizando o painel administrativo.
+
+---
+
+## Funcionalidades
+
+- CRUD de médicos
+- CRUD de pacientes
+- CRUD de consultas
+- Relacionamento entre médicos e pacientes
+- Controle do status das consultas
+- Upload de imagens
+- Gerenciamento dos registros através do Django Admin
+
+---
+
+## Tecnologias utilizadas
+
+- Python
+- Django
+- SQLite
+- Pillow
+
+---
+
+## Como executar
+
+1. Clone este repositório:
+
+```bash
+git clone https://github.com/code-yanD/sistema-medico.git
+```
+
+2. Acesse a pasta do projeto:
+
+```bash
+cd sistema-medico
+```
+
+3. Crie um ambiente virtual:
+
+```bash
+python -m venv venv
+```
+
+4. Ative o ambiente virtual.
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Linux/macOS:
+
+```bash
+source venv/bin/activate
+```
+
+5. Instale as dependências:
+
+```bash
+pip install -r requirements.txt
+```
+
+6. Execute as migrações:
+
+```bash
+python manage.py migrate
+```
+
+7. Crie um superusuário:
+
+```bash
+python manage.py createsuperuser
+```
+
+8. Inicie o servidor:
+
+```bash
+python manage.py runserver
+```
+
+9. Acesse o painel administrativo:
+
+```text
+http://127.0.0.1:8000/admin
+```
+
+---
+
+## Conceitos praticados
+
+Durante o desenvolvimento deste projeto foram utilizados conceitos como:
+
+- Django ORM
+- Modelagem de banco de dados
+- Relacionamentos com ForeignKey
+- CRUD utilizando o Django Admin
+- Migrações
+- Upload de imagens
+- Banco de dados SQLite
+
+---
+
+## Status
+
+Projeto concluído.
